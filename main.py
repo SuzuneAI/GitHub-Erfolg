@@ -23,5 +23,16 @@ def commit_and_push():
         print(f"Fehler beim Commit oder Push: {e}")
 
 
+def check_repo_exists():
+    try:
+        subprocess.run(['git', 'remote', 'get-url', 'origin'], check=True, capture_output=True)
+        return True
+    except subprocess.CalledProcessError:
+        return False
+
+
 if __name__ == "__main__":
-    commit_and_push()
+    if check_repo_exists():
+        commit_and_push()
+    else:
+        print("Repository existiert nicht.")
