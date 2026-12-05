@@ -6,7 +6,7 @@ def commit_and_push():
     try:
         # Überprüfen, ob es Änderungen gibt
         result = subprocess.run(['git', 'status', '--porcelain'], capture_output=True, text=True, check=True)
-        if result.stdout.strip() == "":
+        if not result.stdout.strip():
             print("Keine Änderungen zum Committen.")
             return
 
