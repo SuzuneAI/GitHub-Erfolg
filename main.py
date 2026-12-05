@@ -1,5 +1,6 @@
 import os
 import subprocess
+import discord
 
 
 def commit_and_push():
@@ -23,7 +24,6 @@ def commit_and_push():
     except subprocess.CalledProcessError as e:
         print(f"Fehler beim Commit oder Push: {e}")
         return False
-
 
 def check_repo_exists():
     try:
