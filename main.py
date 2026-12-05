@@ -36,7 +36,7 @@ def check_repo_exists():
 if __name__ == "__main__":
     if check_repo_exists():
         if commit_and_push():
-            print("Alles lief gut!")
+            print("Commit und Push erfolgreich, nya!")
         else:
             print("Es gab einen Fehler.")
     else:
