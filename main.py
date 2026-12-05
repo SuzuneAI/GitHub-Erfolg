@@ -12,6 +12,8 @@ def check_git_push():
         return False
 
 if __name__ == "__main__":
+    # Ändere hier etwas, damit es committet werden kann!
+    print("Ändere diese Zeile!")
     if check_git_push():
         print("Alles ist gut!")
     else:
